@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#073b2e">
+    <meta name="description" content="Shop Cape Culture in Kenya for casual everyday outfits, polished office and occasion layers, beachwear, lingerie and accessories in Kenyan shillings.">
+    <title>Cape Culture — Wear Your Drama</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Free delivery in Nairobi on orders over KSh 10,000</span>
+      <a href="#departments">Explore the full style edit <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <button class="icon-button mobile-menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span class="menu-lines" aria-hidden="true"></span>
+      </button>
+      <a class="wordmark" href="#" aria-label="Cape Culture home">
+        <img class="wordmark-logo" src="assets/cape-culture-brand.png" alt="Cape Culture — Wear Your Drama">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#departments">Shop all</a>
+        <a href="#collection" data-nav-filter="Casual Wear">Casual</a>
+        <a href="#collection" data-nav-filter="Office &amp; Occasion">Work &amp; occasion</a>
+        <a href="#collection" data-nav-filter="Cover-ups">Cover-ups</a>
+        <a href="#collection" data-nav-filter="Swimwear">Swimwear</a>
+        <a href="#collection" data-nav-filter="Accessories">Accessories</a>
+        <a href="#story">Our story</a>
+        <a href="https://wa.me/254716581090" target="_blank" rel="noopener noreferrer" aria-label="Contact Cape Culture on WhatsApp">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-wrap">
+          <span class="sr-only">Search casual wear, office looks, beachwear and accessories</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <input id="search-input" type="search" placeholder="Search casual, office, beachwear & more" autocomplete="off">
+        </label>
+        <button class="icon-button account-button" type="button" aria-label="Your account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M5.2 20c.5-3.5 3.2-5.5 6.8-5.5s6.3 2 6.8 5.5"></path></svg>
+        </button>
+        <button class="bag-button" type="button" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+          <span>Bag</span><span class="bag-count" aria-label="0 items">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> THE ART OF THE ENTRANCE <span></span></p>
+          <h1 id="hero-title">A little more<br><em>drama,</em> darling.</h1>
+          <p class="hero-description">From easy everyday outfits to polished office looks and beach-day favourites, find pieces for every version of you.</p>
+          <a class="button button-gold" href="#departments">Shop the collection <span aria-hidden="true">↗</span></a>
+          <div class="hero-note"><span class="note-star">✳</span> Made for weekdays, weekends and every occasion.</div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-image" src="assets/home-luxury-hero.jpg" alt="Pearl-embellished heels, a black handbag and gold accessories">
+          <div class="hero-image-shade"></div>
+          <div class="hero-stamp"><span>THE</span><b>EVERYDAY<br>TO<br>OCCASION</b><i>✳</i></div>
+          <div class="hero-caption">01 / THE CAPE CULTURE EDIT</div>
+        </div>
+        <div class="hero-index">CAPE CULTURE <span>—</span> 2025</div>
+      </section>
+
+      <section class="category-strip" aria-label="Popular departments">
+        <a href="#collection" data-category="All" class="category-link active"><span class="category-icon">✳</span><span>SHOP EVERYTHING</span></a>
+        <a href="#collection" data-category="Casual Wear" class="category-link"><span class="category-icon">✧</span><span>CASUAL &amp; EVERYDAY</span></a>
+        <a href="#collection" data-category="Office &amp; Occasion" class="category-link"><span class="category-icon">✳</span><span>OFFICE &amp; OCCASION</span></a>
+        <a href="#collection" data-category="Cover-ups" class="category-link"><span class="category-icon">〰</span><span>BIKINI COVER-UPS</span></a>
+        <a href="#collection" data-category="Sarongs" class="category-link"><span class="category-icon">⌁</span><span>SARONGS & PAREOS</span></a>
+        <a href="#collection" data-category="Swim Dresses" class="category-link"><span class="category-icon">♧</span><span>SWIM DRESSES</span></a>
+        <a href="#collection" data-category="Lingerie" class="category-link"><span class="category-icon">♡</span><span>LINGERIE & ROBES</span></a>
+        <a href="#collection" data-category="Jewellery" class="category-link"><span class="category-icon">✧</span><span>JEWELLERY</span></a>
+        <a href="#collection" data-category="Belts" class="category-link"><span class="category-icon">⌁</span><span>BELTS</span></a>
+        <a href="#collection" data-category="Accessories" class="category-link"><span class="category-icon">♡</span><span>ACCESSORIES</span></a>
+      </section>
+
+      <section class="category-directory" id="departments">
+        <div class="directory-heading">
+          <div><p class="eyebrow eyebrow-dark">FOR EVERY DAY, WORK &amp; GETAWAYS</p><h2>Shop by <em>category.</em></h2></div>
+          <a class="text-link" href="#collection" data-category="All">View all  <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="department-grid" id="category-grid"></div>
+      </section>
+
+      <section class="collection section-pad" id="collection">
+        <div class="marketplace-layout">
+          <aside class="shop-sidebar" aria-label="Product categories">
+            <div class="sidebar-heading"><h2>Shop categories</h2><button class="clear-filter" type="button">Clear</button></div>
+            <nav class="sidebar-categories" id="sidebar-categories" aria-label="Filter by category"></nav>
+            <div class="sidebar-promo"><span>✳</span><b>Made for your everyday.</b><small>Ready for every occasion.</small></div>
+          </aside>
+          <div class="collection-main">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow eyebrow-dark">EVERYDAY. OFFICE. OCCASION.</p>
+                <h2 id="collection-title">Shop all <em>essentials.</em></h2>
+              </div>
+              <div class="collection-tools">
+                <p class="results-count" aria-live="polite"></p>
+                <label class="sort-label">Sort by
+                  <select id="sort-select" aria-label="Sort products">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: low to high</option>
+                    <option value="price-high">Price: high to low</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            <p class="empty-state" hidden>No items found. Try another category or search.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="story-image-wrap">
+          <img src="assets/cape-culture-brand.png" alt="Cape Culture logo against flowing gold satin">
+          <span class="story-image-label">A DIFFERENT WAY TO DRESS</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow"><span></span> A NOTE FROM CAPE CULTURE <span></span></p>
+          <h2>From every day<br>to every occasion.<br><em>Wear your drama.</em></h2>
+          <p>At Cape Culture, getting dressed is a chance to express yourself. Our edit brings together relaxed everyday pieces, polished office and occasion layers, and expressive beachwear for wherever the day takes you.</p>
+          <p>Mix, layer and make each piece your own—from an easy weekend outfit to a considered workday look or a beach-day favourite. We believe style should feel effortless, individual and unapologetically you.</p>
+          <a href="#newsletter" class="button button-outline">Get to know us <span aria-hidden="true">↗</span></a>
+          <span class="story-flourish" aria-hidden="true">C<span>C</span></span>
+        </div>
+      </section>
+
+      <section class="values" aria-label="The Cape Culture difference">
+        <div><span class="value-icon">✳</span><p><b>Made to make an entrance</b><small>Considered details. Unforgettable silhouettes.</small></p></div>
+        <div><span class="value-icon">⌁</span><p><b>Feel-good fabrics</b><small>Easy, beautiful pieces made to be lived in.</small></p></div>
+        <div><span class="value-icon">♡</span><p><b>Rooted in expression</b><small>Your style, your story, your kind of drama.</small></p></div>
+      </section>
+
+      <section class="newsletter" id="newsletter">
+        <div class="newsletter-decoration" aria-hidden="true">✳</div>
+        <div>
+          <p class="eyebrow"><span></span> A LITTLE NOTE FROM US <span></span></p>
+          <h2>Good things look<br><em>good on you.</em></h2>
+          <p>First dibs on new drops, styling notes and 10% off your first order.</p>
+        </div>
+        <form class="newsletter-form">
+          <label class="sr-only" for="email-input">Email address</label>
+          <input id="email-input" type="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe to newsletter">Count me in <span aria-hidden="true">→</span></button>
+          <small class="newsletter-message" aria-live="polite">By subscribing, you agree to receive the occasional lovely email.</small>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#" aria-label="Cape Culture home">
+        <img class="wordmark-logo" src="assets/cape-culture-brand.png" alt="Cape Culture — Wear Your Drama">
+      </a>
+      <p>Everyday looks. Statement accessories.<br>A different way to dress.</p>
+      <div class="footer-links"><a href="#collection">Shop</a><a href="#story">Our story</a><a href="https://wa.me/254716581090" target="_blank" rel="noopener noreferrer">WhatsApp +254 716 581090</a><a href="#newsletter">Instagram ↗</a></div>
+      <small class="copyright">© 2025 Cape Culture. Wear your drama.</small>
+    </footer>
+
+    <dialog class="product-dialog" id="product-dialog" aria-labelledby="product-detail-title">
+      <div id="product-detail-content"></div>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <div class="drawer-backdrop"></div>
+    <aside class="bag-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-heading"><h2>Your bag <span class="drawer-count">(0)</span></h2><button class="drawer-close icon-button" type="button" aria-label="Close shopping bag">×</button></div>
+      <div class="bag-items"></div>
+      <div class="bag-empty"><span>✳</span><p>Your next favourite is out there.</p><button class="text-link continue-shopping" type="button">Keep exploring →</button></div>
+      <div class="bag-footer"><div><span>Subtotal</span><b class="bag-subtotal">KSh 0</b></div><p>Confirm delivery fees with us on WhatsApp.</p><button class="button button-gold checkout-button" type="button">Order on WhatsApp <span aria-hidden="true">↗</span></button></div>
+    </aside>
+    <script src="app.js"></script>
+  </body>
+</html>
